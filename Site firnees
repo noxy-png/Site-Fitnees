@@ -1,0 +1,10 @@
+<!-- Botão flutuante WhatsApp -->
+<a href="https://wa.me/5599999999999" 
+   class="whatsapp-float" 
+   target="_blank"
+   aria-label="Fale comigo no WhatsApp">
+   
+   <span class="whatsapp-text">Fale comigo</span>
+   <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" 
+        alt="WhatsApp">
+</a>
